@@ -1,0 +1,32 @@
+[
+  {
+    "s_no": "01",
+    "s_name": "Web Development",
+    "s_desc": "Building and maintaining responsive, fast, and modern websites using HTML, CSS, JavaScript, and frameworks."
+  },
+  {
+    "s_no": "02",
+    "s_name": "React.js",
+    "s_desc": "Creating dynamic and component-based user interfaces with React.js, optimized for performance and scalability."
+  },
+  {
+    "s_no": "03",
+    "s_name": "JavaScript",
+    "s_desc": "Adding interactivity and logic to websites through JavaScript, including DOM manipulation and API integration."
+  },
+  {
+    "s_no": "04",
+    "s_name": "Tailwind CSS",
+    "s_desc": "Designing modern, utility-first styled web interfaces quickly and responsively using Tailwind CSS."
+  },
+  {
+    "s_no": "05",
+    "s_name": "Responsive Design",
+    "s_desc": "Ensuring websites work seamlessly across all devices with mobile-first, responsive design techniques."
+  },
+  {
+    "s_no": "06",
+    "s_name": "Version Control (Git & GitHub)",
+    "s_desc": "Managing code collaboratively and efficiently using Git and GitHub for version control and project tracking."
+  }
+]

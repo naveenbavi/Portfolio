@@ -1,0 +1,91 @@
+.hero{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 35px;
+    
+}
+
+
+.image{
+    margin-top: 150px;
+}
+
+.hero h1{
+    text-align: center;
+    width: 70%;
+    font-size: 60px;
+    font-weight: 600;
+    background: linear-gradient(90deg, #DF8908, #B415ff, #00ffcc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; /* For newer support */
+  -text-fill-color: transparent;
+
+}
+
+.hero h1 span{
+    background: linear-gradient(270deg orange 10%, rgb(195, 32, 195) 100% 100%);
+    background-clip: text;
+    -webkit-background-clip: text;   
+    -webkit-text-fill-color: transparent;
+}
+
+
+.hero p{
+    width: 50%;
+    text-align: center;
+    font-size: 24px;
+    line-height: 40px;
+}
+
+.hero-action{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 24px;
+    margin-bottom: 50px;
+    font-weight: 500;
+    transition: 0.7s;
+}
+
+.hero-connect{
+    padding: 25px 45px;
+    border-radius: 50px;
+    background: linear-gradient(264deg, #DF8908 -5.09%, #B415ff 106.28%);
+    cursor: pointer;
+    white-space: nowrap; 
+    display: inline-block;
+    transition: 0.7s;
+
+}
+
+.hero-action:hover{
+    transform: 0.7s;
+    transform: scale(1.10);
+    gap: 30px;
+}
+
+
+
+.hero-resume{
+    padding: 25px 45px;
+    border-radius: 50px;
+    border: 2px solid;
+    cursor: pointer;
+    /* background: linear-gradient(267deg,#DA7C25 0.36%, #B923E1, 102.06%); */
+    background: linear-gradient(264deg, #DF8908 -5.09%, #B415ff 106.28%);
+}
+
+.hero-connect:hover{
+    border: 2px solid white;
+}
+
+.hero-resume:hover{
+    border-color: #B415ff;    
+}
+
+#anchor-link{
+    text-decoration: none;    
+}
+
